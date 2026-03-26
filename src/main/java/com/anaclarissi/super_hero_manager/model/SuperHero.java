@@ -24,8 +24,6 @@ public class SuperHero implements Serializable {
 
     private String heroDescription;
 
-    private String powerName;
-
     private String powerDescription;
 
 }
